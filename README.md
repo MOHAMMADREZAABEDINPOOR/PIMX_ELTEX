@@ -1,188 +1,64 @@
-<div align="center">
+<!-- PIMX README · PIMX_ELTEX · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxeltex.pages.dev"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX ELTEX: Curiosity meets technology."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxeltex.pages.dev"><img src="assets/pimx-readme/btn-live.svg" height="52" alt="WATCH ON PIMX ELTEX"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX ELTEX: a publishing studio with an episode reel and code slate" />
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="on this page"/></p>
 
-**[English](README.md) · [فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="watch it, then take it apart"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-features.svg" width="100%" alt="inside an episode"/></p>
 
-# 🎬 PIMX ELTEX
+<p align="center"><img src="assets/pimx-readme/04-spotlight.svg" width="100%" alt="episode 01, seven builds"/></p>
 
-<!-- pimx-live-site:start -->
-## Live website
+<p align="center"><img src="assets/pimx-readme/05-spotlight.svg" width="100%" alt="episode 02, six builds"/></p>
 
-**[Open PIMX_ELTEX ↗](https://pimxeltex.pages.dev/)**
+<p align="center"><img src="assets/pimx-readme/06-flow.svg" width="100%" alt="how a request is served"/></p>
 
-[Alternate Cloudflare Workers website ↗](https://pimx-eltex.mohammadrezaabedinpoor6.workers.dev/)
-<!-- pimx-live-site:end -->
+<p align="center"><img src="assets/pimx-readme/07-pipeline.svg" width="100%" alt="publishing an episode"/></p>
 
-A Next.js publishing platform for AI-building episodes, code resources and project previews, with member accounts, comments and an administrative console.
+<p align="center"><img src="assets/pimx-readme/08-privacy.svg" width="100%" alt="security, written down"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [Static artwork](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/09-numbers.svg" width="100%" alt="limits that hold"/></p>
 
-| At a glance | Details |
-|:---|:---|
-| 🎬 Experience | Web application / browser experience |
-| 🧰 Built with | `React` · `Next.js` · `TypeScript` · `Framer Motion` |
-| 🌐 Documentation | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/10-commands.svg" width="100%" alt="the scripts you&#x27;ll use"/></p>
 
-[✨ Features](#features) · [🚀 Getting started](#getting-started) · [⚙️ Configuration](#configuration) · [🌍 Deployment](#deployment)
+<a id="run-locally"></a>
 
-📖 [Detailed project guide](docs/PROJECT_GUIDE.md)
+<p align="center"><img src="assets/pimx-readme/11-quick.svg" width="100%" alt="run it locally"/></p>
 
----
-
-<a id="features"></a>
-
-## ✨ Features
-
-| Area | Included capability |
-|:---|:---|
-| ⚡ Workflow | Episode pages, code library and bundled project content |
-| 👤 Accounts | Member authentication, profile and session controls |
-| 👤 Accounts | Comments, reactions and content administration |
-| 🔌 Integration | Drizzle/D1 migrations, email helpers and Cloudflare deployment |
-
-<a id="stack"></a>
-
-## 🧰 Stack
-
-| Tool | Version / source |
-|---|---|
-| React | `19.2.8` |
-| Next.js | `16.3.5` |
-| TypeScript | `^5` |
-| Framer Motion | `^13.2.0` |
-| Tailwind CSS | `^4` |
-
-<a id="getting-started"></a>
-
-## 🚀 Getting started
-
-Node.js 22.12+ and the package manager declared in package.json. Install dependencies from the checked-in lockfile where available.
-
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX.git
 cd PIMX_ELTEX
-
 npm ci
-npm run dev
-```
-
-<a id="configuration"></a>
-
-## ⚙️ Configuration
-
-These names are found in the example configuration or source; not all are required. Check their defaults/usage in those files and supply secrets only in your local or hosting environment.
-
-| Name | Role |
-|---|---|
-| `AUTH_SECRET` | Credential/connection setting; keep private |
-| `NEXT_DIST_DIR` | Application setting; inspect its definition |
-| `NEXT_PUBLIC_CF_ANALYTICS_TOKEN` | Public browser configuration; never put secrets here |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Public browser configuration; never put secrets here |
-| `NEXT_PUBLIC_PRIVACY_EMAIL` | Public browser configuration; never put secrets here |
-| `NEXT_PUBLIC_SITE_URL` | Public browser configuration; never put secrets here |
-| `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Public browser configuration; never put secrets here |
-| `NEXT_PUBLIC_YOUTUBE_URL` | Public browser configuration; never put secrets here |
-| `PIMX_STATIC_BUILD` | Application setting; inspect its definition |
-| `SMTP_APP_PASSWORD` | Credential/connection setting; keep private |
-| `SMTP_USER` | Application setting; inspect its definition |
-| `TURNSTILE_SECRET_KEY` | Credential/connection setting; keep private |
-
-Hosting bindings: `ASSETS`, `BACKEND`, `DB`.
-
-<a id="usage"></a>
-
-## 🎯 Usage
-
-Set public configuration from `.env.example` and Worker secrets from `.dev.vars.example`. Prepare the local D1 database using `npm run db:setup:local`; use the Cloudflare preview for bindings-backed workflows.
-
-<a id="project-structure"></a>
-
-## 🗂️ Project structure
-
-| Path | Role |
-|---|---|
-| [`assets/`](assets/) | Brand/media/README assets |
-| [`docs/`](docs/) | Supporting documentation |
-| [`drizzle/`](drizzle/) | Database migrations |
-| [`public/`](public/) | Public web assets |
-| [`scripts/`](scripts/) | Development and maintenance utilities |
-| [`src/`](src/) | Application source |
-| [`package.json`](package.json) | Project entry/configuration file |
-| [`tsconfig.json`](tsconfig.json) | Project entry/configuration file |
-| [`wrangler.toml`](wrangler.toml) | Project entry/configuration file |
-| [`wrangler.worker.toml`](wrangler.worker.toml) | Project entry/configuration file |
-
-<a id="commands-and-checks"></a>
-
-## 🧪 Commands and checks
-
-| Command | Purpose |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 Development server |
-| `npm run build` | 📦 Production build |
-| `npm run start` | ▶️ Application server |
-| `npm run lint` | 🧹 Lint source |
-| `npm run typecheck` | 🔧 typecheck |
-| `npm run preview` | 👀 Preview a build |
-| `npm run pages:build` | 🔧 pages:build |
-
-```bash
-npm run dev
-npm run build
-npm run start
-npm run lint
-npm run typecheck
-npm run security:secrets
-npm run preview
-npm run pages:build
 npm run db:setup:local
+npm run dev
 ```
 
-These commands are declared in package.json; the list is not a test execution report. Test commands may need a browser, service or prepared database.
+<p align="center"><img src="assets/pimx-readme/12-limits.svg" width="100%" alt="honest status"/></p>
 
-<a id="deployment"></a>
+<p align="center"><img src="assets/pimx-readme/13-faq.svg" width="100%" alt="things people ask"/></p>
 
-## 🌍 Deployment
+<p align="center"><img src="assets/pimx-readme/14-timeline.svg" width="100%" alt="two weeks of building"/></p>
 
-Use build/start for Node hosting, or the Cloudflare-specific package.json scripts with your own bindings. Configure databases/secrets separately and consult the repository’s supporting guides.
+<p align="center"><img src="assets/pimx-readme/15-related.svg" width="100%" alt="from the same workshop"/></p>
 
-<a id="limitations"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX AGENT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX STUDY"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-rel2.svg" height="46" alt="PIMX PORTAL"/></a>
+</p>
 
-## 📌 Limitations
+<p align="center"><img src="assets/pimx-readme/16-credits.svg" width="100%" alt="built with"/></p>
 
-Next.js development mode does not reproduce all Cloudflare bindings. Email and authentication need environment-specific secrets. Content-publishing and remote-migration scripts write to external resources; configure them deliberately.
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-<a id="troubleshooting"></a>
-
-## 🛠️ Troubleshooting
-
-- Missing packages: install dependencies using the project’s package manager.
-- API/network failure: check the configured origin, provider and hosting bindings.
-- Old assets: rebuild when a build script exists, then clear the browser cache.
-
-<a id="contributing"></a>
-
-## 🤝 Contributing
-
-Create a focused branch, verify the affected behavior and explain the change clearly. Keep private data, build outputs and local databases out of commits.
-
-<a id="license"></a>
-
-## 📄 License
-
-No repository-level license file is included in this snapshot. Public visibility alone does not grant reuse rights; contact the repository owner for terms.
-
----
-
-Part of **PIMX** · Documentation in English and Persian.
-
----
-
-<div align="center">
-
-🎬 **PIMX ELTEX** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>

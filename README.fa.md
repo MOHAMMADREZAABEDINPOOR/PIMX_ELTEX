@@ -1,200 +1,72 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX ELTEX: a publishing studio with an episode reel and code slate" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🎬 PIMX ELTEX
+<!-- PIMX README · PIMX_ELTEX · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxeltex.pages.dev"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX ELTEX: جایی که کنجکاوی به تکنولوژی می‌رسه."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxeltex.pages.dev"><img src="assets/pimx-readme/btn-live.fa.svg" height="52" alt="تماشا در PIMX ELTEX"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-<!-- pimx-live-site:start -->
-## وب‌سایت آنلاین
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="توی این صفحه"/></p>
 
-**[مشاهدهٔ PIMX_ELTEX ↗](https://pimxeltex.pages.dev/)**
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="ببین، بعد بازش کن"/></p>
 
-[نسخهٔ Cloudflare Workers ↗](https://pimx-eltex.mohammadrezaabedinpoor6.workers.dev/)
-<!-- pimx-live-site:end -->
+<p align="center"><img src="assets/pimx-readme/03-features.fa.svg" width="100%" alt="داخل یک اپیزود"/></p>
 
-پلتفرم Next.js برای انتشار قسمت‌های ساخت پروژه با هوش مصنوعی، منابع کد و پیش‌نمایش، همراه حساب اعضا، نظرات و پنل مدیریت.
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="اپیزود ۰۱، هفت ساخته"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/05-spotlight.fa.svg" width="100%" alt="اپیزود ۰۲، شش ساخته"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🎬 تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `React` · `Next.js` · `TypeScript` · `Framer Motion` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/06-flow.fa.svg" width="100%" alt="یک درخواست چطور پاسخ می‌گیره"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/07-pipeline.fa.svg" width="100%" alt="انتشار یک اپیزود"/></p>
 
-📖 [راهنمای تفصیلی پروژه](docs/PROJECT_GUIDE.md)
+<p align="center"><img src="assets/pimx-readme/08-privacy.fa.svg" width="100%" alt="امنیت، مکتوب"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/09-numbers.fa.svg" width="100%" alt="محدودیت‌هایی که سر جاشونن"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/10-commands.fa.svg" width="100%" alt="اسکریپت‌هایی که لازم داری"/></p>
 
-## ✨ امکانات
+<a id="run-locally"></a>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| ⚡ روند کار | صفحات قسمت‌ها، کتابخانه کد و محتوای همراه |
-| 👤 حساب‌ها | ورود اعضا، پروفایل و کنترل نشست |
-| 👤 حساب‌ها | نظرات، واکنش و مدیریت محتوا |
-| 🔌 اتصال | مایگریشن Drizzle/D1، ابزار ایمیل و استقرار Cloudflare |
-
-<a id="پشته-فنی"></a>
-
-## 🧰 پشته فنی
-
-| ابزار | نسخه یا منبع |
-|---|---|
-| React | `19.2.8` |
-| Next.js | `16.3.5` |
-| TypeScript | `^5` |
-| Framer Motion | `^13.2.0` |
-| Tailwind CSS | `^4` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/11-quick.fa.svg" width="100%" alt="اجرا روی سیستم خودت"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX.git
 cd PIMX_ELTEX
-
 npm ci
-npm run dev
-```
-
-</div>
-
-<a id="تنظیمات"></a>
-
-## ⚙️ تنظیمات
-
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
-
-| نام | کاربرد |
-|---|---|
-| `AUTH_SECRET` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `NEXT_DIST_DIR` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `NEXT_PUBLIC_CF_ANALYTICS_TOKEN` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `NEXT_PUBLIC_PRIVACY_EMAIL` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `NEXT_PUBLIC_SITE_URL` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `NEXT_PUBLIC_YOUTUBE_URL` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
-| `PIMX_STATIC_BUILD` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `SMTP_APP_PASSWORD` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `SMTP_USER` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `TURNSTILE_SECRET_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-
-اتصال‌های میزبانی: `ASSETS`, `BACKEND`, `DB`.
-
-<a id="استفاده"></a>
-
-## 🎯 استفاده
-
-تنظیم عمومی را از `.env.example` و اسرار Worker را از `.dev.vars.example` آماده کنید. دیتابیس محلی D1 را با `npm run db:setup:local` بسازید؛ برای جریان‌های وابسته به اتصال، پیش‌نمایش Cloudflare را اجرا کنید.
-
-<a id="ساختار-پروژه"></a>
-
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`docs/`](docs/) | راهنمای تکمیلی |
-| [`drizzle/`](drizzle/) | مایگریشن دیتابیس |
-| [`public/`](public/) | فایل عمومی وب |
-| [`scripts/`](scripts/) | ابزار توسعه و نگهداری |
-| [`src/`](src/) | کد برنامه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`tsconfig.json`](tsconfig.json) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.toml`](wrangler.toml) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.worker.toml`](wrangler.worker.toml) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-| `npm run build` | 📦 ساخت نسخه انتشار |
-| `npm run start` | ▶️ سرور برنامه |
-| `npm run lint` | 🧹 بررسی سبک کد |
-| `npm run typecheck` | 🔧 typecheck |
-| `npm run preview` | 👀 پیش‌نمایش خروجی |
-| `npm run pages:build` | 🔧 pages:build |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-npm run build
-npm run start
-npm run lint
-npm run typecheck
-npm run security:secrets
-npm run preview
-npm run pages:build
 npm run db:setup:local
+npm run dev
 ```
 
 </div>
 
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
+<p align="center"><img src="assets/pimx-readme/12-limits.fa.svg" width="100%" alt="وضعیت صادقانه"/></p>
 
-<a id="استقرار"></a>
+<p align="center"><img src="assets/pimx-readme/13-faq.fa.svg" width="100%" alt="چیزهایی که می‌پرسن"/></p>
 
-## 🌍 استقرار
+<p align="center"><img src="assets/pimx-readme/14-timeline.fa.svg" width="100%" alt="دو هفته ساختن"/></p>
 
-برای مسیر Node از build و start و برای Cloudflare از اسکریپت‌های مخصوص package.json و اتصال‌های خودتان استفاده کنید. دیتابیس و اسرار باید جدا تنظیم شوند؛ راهنمای تکمیلی مخزن را بخوانید.
+<p align="center"><img src="assets/pimx-readme/15-related.fa.svg" width="100%" alt="از همون کارگاه"/></p>
 
-<a id="محدودیت‌ها"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX AGENT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX STUDY"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX PORTAL"/></a>
+</p>
 
-## 📌 محدودیت‌ها
+<p align="center"><img src="assets/pimx-readme/16-credits.fa.svg" width="100%" alt="ساخته‌شده با"/></p>
 
-حالت توسعه Next.js همه اتصال‌های Cloudflare را بازسازی نمی‌کند. ایمیل و ورود به اسرار محیط نیاز دارند. اسکریپت انتشار محتوا و مایگریشن remote روی منابع بیرونی می‌نویسند.
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🎬 **PIMX ELTEX** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
